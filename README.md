@@ -1,4 +1,5 @@
 tạo thư mục inc bỏ 2 file bootstrap và layout
+
 tạo thư mục khachhang bỏ 13 file contracts,inc,index,invoices,logout,login,maintenance,meters,notifications,payments,profile,register,rooms
 
 # Quản lý nhà trọ & căn hộ (PHP + MySQL/MariaDB)
